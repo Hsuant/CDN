@@ -1,4 +1,14 @@
 {
   "version": "v1",
-  "content": []
+  "content": [
+    {
+      "title": "Boshaw's Blog",
+      "link": "https://boshaw04.github.io/",
+      "avatar": "https://github.com/Boshaw04.png",
+      "descr": "保持热爱，探索未知，记录技术与生活。",
+      "topimg": "",
+      "tag": "技术与生活",
+      "color": "#8B5CF6"
+    }
+  ]
 }
